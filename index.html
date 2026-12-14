@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrainStep — Privacy Policy / Политика конфиденциальности</title>
+  <style>
+    :root {
+      --bg: #F7F6F2;
+      --card: #FFFFFF;
+      --text: #141519;
+      --secondary: #686A73;
+      --border: #E7E5DF;
+      --surface: #EFEDE7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--secondary);
+      font-size: 14px;
+      margin-top: 4px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: 14px;
+      gap: 4px;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--secondary);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--card);
+      color: var(--text);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 24px 0 8px;
+    }
+    h2:first-child { margin-top: 0; }
+    p, li {
+      color: #2B2D35;
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    a {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1>TrainStep</h1>
+        <div class="meta">Privacy Policy · Политика конфиденциальности</div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-ru" onclick="setLang('ru')">Русский</button>
+      </div>
+    </div>
+
+    <div id="content-en" class="card">
+      <h2>Privacy Policy</h2>
+      <p><strong>Effective date:</strong> December 15, 2026<br />
+         <strong>Application:</strong> TrainStep (<code>com.trainstep.app</code>)<br />
+         <strong>Developer contact:</strong> <a href="mailto:stas.chebot1@gmail.com">stas.chebot1@gmail.com</a></p>
+
+      <h2>1. Data Collection</h2>
+      <p>TrainStep is designed to be completely offline and private. We do <strong>not</strong> collect, transmit, store, sell, or share any personal data, workout history, usage analytics, or device identifiers. The app does not require an account, does not display ads, does not use third-party analytics or tracking SDKs, and does not request internet access permission.</p>
+
+      <h2>2. Local Storage &amp; Backups</h2>
+      <ul>
+        <li><strong>Local database:</strong> All workouts, exercises, sets, and preferences are stored strictly on your device.</li>
+        <li><strong>Android Auto Backup:</strong> If you have enabled Android backup in your device settings, Android may back up your app database to your personal Google account according to Google's privacy policy. You can disable this at any time in your device settings.</li>
+        <li><strong>Manual Export / Import:</strong> You may export or restore a local JSON backup file using Android's system file picker. These files are saved only to the location you choose and are never sent to the developer.</li>
+      </ul>
+
+      <h2>3. Children's Privacy</h2>
+      <p>TrainStep is not directed to children under 13 and does not knowingly collect personal information from anyone.</p>
+
+      <h2>4. Changes to This Policy</h2>
+      <p>If this Privacy Policy changes in the future (for example, if optional cloud sync is added), the updated policy will be published on this page with a new effective date.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:stas.chebot1@gmail.com">stas.chebot1@gmail.com</a>.</p>
+    </div>
+
+    <div id="content-ru" class="card hidden">
+      <h2>Политика конфиденциальности</h2>
+      <p><strong>Дата вступления в силу:</strong> 15 декабря 2026 г.<br />
+         <strong>Приложение:</strong> TrainStep (<code>com.trainstep.app</code>)<br />
+         <strong>Контакт разработчика:</strong> <a href="mailto:stas.chebot1@gmail.com">stas.chebot1@gmail.com</a></p>
+
+      <h2>1. Сбор данных</h2>
+      <p>TrainStep работает полностью офлайн. Разработчик <strong>не</strong> собирает, не передаёт, не хранит на сторонних серверах и не продаёт какие-либо персональные данные, историю тренировок, аналитику использования или идентификаторы устройства. Приложение не требует регистрации, не содержит рекламы, не использует сторонние SDK аналитики и не запрашивает разрешение на доступ в интернет.</p>
+
+      <h2>2. Локальное хранение и резервные копии</h2>
+      <ul>
+        <li><strong>Локальная база данных:</strong> Все тренировки, упражнения, подходы и настройки хранятся исключительно на вашем устройстве.</li>
+        <li><strong>Android Auto Backup:</strong> Если на вашем устройстве включено системное резервное копирование Android, система может сохранять базу приложения в ваш личный аккаунт Google в соответствии с политикой конфиденциальности Google. Вы можете отключить это в настройках устройства в любой момент.</li>
+        <li><strong>Ручной экспорт / импорт:</strong> Вы можете самостоятельно сохранять и восстанавливать резервную копию в формате JSON через системный файловый менеджер. Файл сохраняется только туда, куда вы укажете, и не передаётся разработчику.</li>
+      </ul>
+
+      <h2>3. Конфиденциальность детей</h2>
+      <p>Приложение TrainStep не предназначено для детей младше 13 лет и не собирает персональные данные каких-либо пользователей.</p>
+
+      <h2>4. Изменения политики</h2>
+      <p>При обновлении настоящей Политики конфиденциальности (например, при добавлении опциональной облачной синхронизации) новая версия будет опубликована на этой странице с обновлённой датой.</p>
+
+      <h2>5. Обратная связь</h2>
+      <p>По всем вопросам, связанным с конфиденциальностью, вы можете написать разработчику: <a href="mailto:stas.chebot1@gmail.com">stas.chebot1@gmail.com</a>.</p>
+    </div>
+  </div>
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('content-ru').classList.toggle('hidden', lang !== 'ru');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+      document.documentElement.lang = lang;
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('ru')) {
+      setLang('ru');
+    }
+  </script>
+</body>
+</html>
